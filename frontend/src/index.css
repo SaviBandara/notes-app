@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Poppins', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+
+  /* Input box */
+  .input-box {
+    @apply w-full text-sm bg-transparent border border-slate-300 px-5 py-3 rounded mb-4 outline-none
+    focus:border-purple-500 focus:ring-1 focus:ring-purple-500;
+  }
+
+  /* Icon button */
+  .icon-btn {
+    @apply text-xl text-slate-300 cursor-pointer hover:text-purple-600 transition-colors;
+  }
+
+  /* Label */
+  .input-label {
+    @apply text-xs text-slate-500 font-medium;
+  }
+
+  /* Primary button */
+  .btn-primary {
+    @apply w-full bg-purple-600 text-white font-medium py-3 rounded-lg hover:bg-purple-700 active:scale-[0.98] transition-all;
+  }
+}
